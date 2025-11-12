@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bootstrap Uslubidagi Kartalar</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f9fafb;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 40px;
+      background-color: #0d6efd;
+    }
+
+    nav h1 {
+      font-size: 28px;
+      color: white;
+    }
+
+    .right-nav {
+      display: flex;
+      gap: 30px;
+    }
+
+    .right-nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+
+    .right-nav a:hover {
+      color: #cfe2ff;
+    }
+
+    main {
+      display: flex;
+      gap: 30px;
+      margin: 40px auto;
+      justify-content: center;
+      flex-wrap: wrap;
+      max-width: 1200px;
+    }
+
+    .card {
+      width: 320px;
+      background-color: white;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .card h2 {
+      font-size: 20px;
+      margin-top: 15px;
+      color: #0d6efd;
+    }
+
+    .card p {
+      font-size: 14px;
+      margin-top: 10px;
+      color: #555;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <h1>MyWebsite</h1>
+    <div class="right-nav">
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+  </nav>
+
+<section style="padding: 30px; background: #f0f0f0;">
+  <h2 style="font-size: 28px; color: #0d6efd; text-align: center;">Men haqimda</h2>
+  <p style="max-width: 700px; margin: 20px auto; font-size: 18px; line-height: 1.6; color: #333;">
+    Men zamonaviy texnologiyalarga, ayniqsa veb-dasturlash va dizaynga qiziqaman. Internet orqali bilim olish, tajriba orttirish va o'z loyihalarimni yaratish — mening asosiy maqsadlarimdan biridir. Har kuni yangi narsalarni o‘rganishga intilaman va bu yo‘lda izchil harakat qilaman. Kelajakda o‘z sohamda kuchli mutaxassis bo‘lishni istayman.
+  </p>
+</section>
+
+  <main>
+    <div class="card">
+      <img src="image.png" alt="Rasm">
+      <h2>Dasturlash Asoslari</h2>
+      <p>HTML, CSS va JavaScript orqali veb sahifalar yaratishni o`rganing. Bu sizga kuchli poydevor beradi.</p>
+    </div>
+    <div class="card">
+      <img src="image.png" alt="Rasm">
+      <h2>Texnologiya Yangiliklari</h2>
+      <p>Eng so`nggi IT yangiliklar, AI rivojlanishi va smart qurilmalar haqida maqolalarni o`qing.</p>
+    </div>
+    <div class="card">
+      <img src="image.png" alt="Rasm">
+      <h2>UI/UX Dizayn</h2>
+      <p>Foydalanuvchi tajribasini yaxshilash uchun dizayn prinsiplari va Figma ish tartibini o`rganing.</p>
+    </div>
+  </main>
+</body>
+</html>

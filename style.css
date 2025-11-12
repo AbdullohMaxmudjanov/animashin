@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cart {
+    width: 200px;
+    height: 200px;
+    margin: auto;
+    margin-top: 100px;
+    background-color: blue;
+    border-radius: 6px;
+    cursor: pointer;
+}
+input {
+    width: 200px;
+    height: 200px;
+    border: navajowhite;
+    border: 1px soild black;
+    margin-left: 200px;
+}
+.cart:hover {
+    background-color: red;
+}
+.cart:active {
+    background-color: pink;
+}
+input:focus {
+    background-color: red;
+}
